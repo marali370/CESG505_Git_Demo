@@ -43,8 +43,6 @@ class TestPlateElement(unittest.TestCase):
             element.setDisp(U1,U2,U3)
             self.tests.append([element,F1,F2,F3])
 
-            break
-
         f.close()
 
     def test_F1(self):
@@ -57,11 +55,19 @@ class TestPlateElement(unittest.TestCase):
 
     def test_F2(self):
         # your job to implement this test
-        raise NotImplementedError
+        for element, F1, F2, F3 in self.tests:
+            myF2 = element.getF2()
+            self.assertAlmostEqual(myF2[0], F2[0])
+            self.assertAlmostEqual(myF2[1], F2[1])
+        # raise NotImplementedError
 
     def test_F3(self):
         # your job to implement this test
-        raise NotImplementedError
+        for element, F1, F2, F3 in self.tests:
+            myF3 = element.getF3()
+            self.assertAlmostEqual(myF3[0], F3[0])
+            self.assertAlmostEqual(myF3[1], F3[1])
+        # raise NotImplementedError
 
 if __name__ == '__main__':
     unittest.main()
