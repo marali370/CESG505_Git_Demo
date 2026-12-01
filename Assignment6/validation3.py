@@ -22,23 +22,23 @@ class TestPlateElement(unittest.TestCase):
 
     def setUp(self):
         # define sample values
-        f = open('examples.csv','r')
+        f = open('Assignment6/examples.csv','r')
 
         # you need to read and organize the test cases
         self.tests = []
         for line in f:
             pass   # ... THIS IS YOUR JOB
             vals = [ float(x) for x in line.split(',') ]
-            X1 = np.array(vals[0:1])
-            X2 = np.array(vals[2:3])
-            X3 = np.array(vals[4:5])
+            X1 = np.array(vals[0:2])
+            X2 = np.array(vals[2:4])
+            X3 = np.array(vals[4:6])
             params = {'E':vals[6], 'nu':vals[7]}
-            U1 = np.array(vals[8:9])
-            U2 = np.array(vals[10:11])
-            U3 = np.array(vals[12:13])
-            F1 = np.array(vals[14:15])
-            F2 = np.array(vals[16:17])
-            F3 = np.array(vals[18:19])
+            U1 = np.array(vals[8:10])
+            U2 = np.array(vals[10:12])
+            U3 = np.array(vals[12:14])
+            F1 = np.array(vals[14:16])
+            F2 = np.array(vals[16:18])
+            F3 = np.array(vals[18:20])
             element = PlateElement(X1,X2,X3,params)
             element.setDisp(U1,U2,U3)
             self.tests.append([element,F1,F2,F3])
