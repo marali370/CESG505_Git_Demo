@@ -51,7 +51,6 @@ class TestPlateElement(unittest.TestCase):
             myF1 = element.getF1()
             self.assertAlmostEqual(myF1[0], F1[0])
             self.assertAlmostEqual(myF1[1], F1[1])
-        # raise NotImplementedError
 
     def test_F2(self):
         # your job to implement this test
@@ -59,7 +58,7 @@ class TestPlateElement(unittest.TestCase):
             myF2 = element.getF2()
             self.assertAlmostEqual(myF2[0], F2[0])
             self.assertAlmostEqual(myF2[1], F2[1])
-        # raise NotImplementedError
+
 
     def test_F3(self):
         # your job to implement this test
@@ -67,7 +66,7 @@ class TestPlateElement(unittest.TestCase):
             myF3 = element.getF3()
             self.assertAlmostEqual(myF3[0], F3[0])
             self.assertAlmostEqual(myF3[1], F3[1])
-        # raise NotImplementedError
+
 
 if __name__ == '__main__':
     unittest.main()
